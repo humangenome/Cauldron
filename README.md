@@ -55,7 +55,7 @@ Press T to talk to everyone on the server. Needs CauldronServer 0.1.22 or newer.
 2. Run it. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**.
 3. Open Cauldron, add the server's IP and port, and click Connect.
 
-If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again, or turn Smart App Control off in Windows Security under App & browser control.
+If Windows says Smart App Control blocked the installer, wait a day or two for Windows to recognize the new version and run it again.
 
 If the app closes to update and then won't open, download `CauldronSetup-latest.exe` from the [latest release](https://github.com/HumanGenome/Cauldron/releases/latest) and run it again.
 
