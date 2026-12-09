@@ -36,7 +36,7 @@ The Console tab runs RCON commands with the server's admin password: check the s
 </p>
 
 ### 💾 World backups
-Click World to download a backup, restore an earlier world, upload a Witchspire save from your PC, or copy the latest backup from another of your servers. The server backs up the world that was running first, then restarts with the new one. A CauldronServer you run yourself also backs up the world when Witchspire saves, at most once every 15 minutes, and keeps each backup for 30 days.
+Click World to download a backup, restore an earlier world, upload a Witchspire save from your PC, or copy the latest backup from another of your servers. The server backs up the world that was running first, then restarts with the new one. A CauldronServer you run yourself also backs up the world when Witchspire saves, at most once every 15 minutes. It removes only those automatic backups: the oldest once they pass 512 MB in all, or a tenth of the drive's free space if that's less, and any older than 30 days. Backups you make or upload, and the copies made before a restore, are never removed.
 
 <p align="center">
   <img src="docs/img/app-v0.1.27-world.png" alt="The Cauldron World window: the server's backups with date and size, Refresh, Download and Restore, Upload a save, and Copy a world from another server" width="620">
